@@ -1,0 +1,11 @@
+# Rust build artifacts
+/target/
+
+# Local databases and state
+*.db
+*.db-journal
+/data/
+
+# OS specific files
+.DS_Store
+Thumbs.db
